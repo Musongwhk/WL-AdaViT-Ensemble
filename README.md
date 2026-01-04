@@ -80,5 +80,5 @@ Run the following Python script to conduct greedy search according to validation
 
 The result including model selection will be saved in the experiment directory in section **Training Multiple Model Variants**. 
 ```bash
-Python greedy_search.py
+python greedy_search.py
 ```
